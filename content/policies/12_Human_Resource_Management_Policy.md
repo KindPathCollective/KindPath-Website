@@ -2,43 +2,43 @@
 
 # Human Resource Management Policy
 
-Version 1.0 | Effective: 29 August 2026 | Review: 29 August 2027 | Owner: Director
+Version 1.1 | Effective: 23 December 2026 | Review: 29 August 2027 | Owner: Director
 
 ## 1. Purpose
 
-To ensure everyone delivering support on KindPathís behalf ó employed, contracted, volunteer, or family member ó is suitable, screened, inducted, supervised and supported to do the work safely.
+To ensure everyone delivering support on KindPath‚Äôs behalf ‚Äî employed, contracted, volunteer, or family member ‚Äî is suitable, screened, inducted, supervised and supported to do the work safely.
 
 ## 2. Legislative and standards basis
 
-* NDIS Practice Standards, Module 2: Governance and Operational Management ó Human resource management.
-* NDIS Worker Screening Check requirements (NDIS Practice Standards; National Disability Insurance Scheme (Practice Standards ó Worker Screening) Rules 2018).
-* Child Protection (Working with Children) Act 2012 (NSW) ó Working With Children Check, if supporting anyone under 18.
-* Fair Work Act 2009 (Cth) ó general employment obligations for anyone engaged as an employee.
+* NDIS Practice Standards, Module 2: Governance and Operational Management ‚Äî Human resource management.
+* NDIS Worker Screening Check requirements (NDIS Practice Standards; National Disability Insurance Scheme (Practice Standards ‚Äî Worker Screening) Rules 2018).
+* Child Protection (Working with Children) Act 2012 (NSW) ‚Äî Working With Children Check, if supporting anyone under 18.
+* Fair Work Act 2009 (Cth) ‚Äî general employment obligations for anyone engaged as an employee.
 
 ## 3. Policy statement
 
-Every person delivering KindPath support ó including a family member of the Director ó meets the same minimum screening, induction and supervision standard before working unsupervised with a participant. Being a family member does not substitute for screening, training, or supervision; if anything, it requires the same rigour plus explicit attention to the boundary risks that come with an existing personal relationship (see the Independence and Informed Choice Policy and Sexual Harassment and Bullying Prevention Policy).
+Every person delivering KindPath support ‚Äî including a family member of the Director ‚Äî meets the same minimum screening, induction and supervision standard before working unsupervised with a participant. Being a family member does not substitute for screening, training, or supervision; if anything, it requires the same rigour plus explicit attention to the boundary risks that come with an existing personal relationship (see the Independence and Informed Choice Policy and Sexual Harassment and Bullying Prevention Policy).
 
-## 4. Screening (priority action ó currently a gap, see Risk Register)
+## 4. Screening
 
 * NDIS Worker Screening Check obtained before a worker provides support to any participant, and kept current.
 * Working With Children Check obtained for any worker who may support a participant under 18.
-* Until screening is confirmed in place for a given worker, that workerís contact with participants is treated as a documented, accepted interim risk, sign off by the Director, with a firm date to close the gap ó not an indefinite arrangement.
+* No one delivers supports through KindPath without a cleared NDIS Worker Screening Check. A pending application is not enough.
 
 ## 5. Induction
 
-Every worker, before supporting a participant, is walked through (at minimum): this governance folioís Module 1 policies, the Safeguarding Policy, the Sexual Harassment and Bullying Prevention Policy, the WHS Policy, and the specific participantís support plan and any documented boundary agreements.
+Every worker, before supporting a participant, is walked through (at minimum): this governance folio‚Äôs Module 1 policies, the Safeguarding Policy, the Sexual Harassment and Bullying Prevention Policy, the WHS Policy, and the specific participant‚Äôs support plan and any documented boundary agreements.
 
 ## 6. Supervision
 
-* Family-member and informal workers receive regular, explicit supervision conversations with the Director ó not assumed to be unnecessary because of the existing relationship. This includes deliberately checking in on professional boundaries, not just task completion.
-* Any boundary lapse (see the Safeguarding Policyís ìboundary concerns that fall short of abuseî procedure) is addressed through supervision, documented, and followed up.
+* Family-member and informal workers receive regular, explicit supervision conversations with the Director ‚Äî not assumed to be unnecessary because of the existing relationship. This includes deliberately checking in on professional boundaries, not just task completion.
+* Any boundary lapse (see the Safeguarding Policy‚Äôs ‚Äúboundary concerns that fall short of abuse‚Äù procedure) is addressed through supervision, documented, and followed up.
 * Supervision frequency scales with role risk: at minimum monthly for anyone providing regular direct support, more often while KindPath is establishing new practices (as it currently is).
 
 ## 7. Worker wellbeing
 
 * Workers are supported to raise their own discomfort or safety concerns about a support relationship without it being treated as a failure on their part (see Sexual Harassment and Bullying Prevention Policy, WHS Policy).
-* Workload and role clarity are reviewed regularly ó a worker should always know exactly what their role does and does not include for a given participant.
+* Workload and role clarity are reviewed regularly ‚Äî a worker should always know exactly what their role does and does not include for a given participant.
 
 ## 8. Roles and responsibilities
 
@@ -47,7 +47,7 @@ Every worker, before supporting a participant, is walked through (at minimum): t
 
 ## 9. Related documents
 
-WHS Policy and Procedures ∑ Sexual Harassment and Bullying Prevention Policy ∑ Staff and Volunteer Code of Conduct ∑ Child Safe Policy
+WHS Policy and Procedures ¬∑ Sexual Harassment and Bullying Prevention Policy ¬∑ Staff and Volunteer Code of Conduct ¬∑ Child Safe Policy
 
 ## 10. Review
 

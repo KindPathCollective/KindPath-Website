@@ -1,7 +1,7 @@
 # KindPath Collective — Public Website
 
-Static site for KindPath Collective Inc: free, broad-spectrum advocacy
-and research on Bundjalung Country, Northern NSW.
+Static site for KindPath Collective Inc, an incorporated association in the
+Northern Rivers, NSW, planning advocacy and research. It is not operating yet.
 
 ## Structure
 
@@ -12,13 +12,13 @@ and research on Bundjalung Country, Northern NSW.
   the templates and content in this script plus `content/policies/`.
 - `assets/` — logo and stylesheet.
 - `policies/` — generated policy pages (do not hand-edit; rebuild instead).
-- `index.html`, `about.html`, `services.html`, `contact.html`, `get-help.html` — generated
+- `index.html`, `about.html`, `services.html`, `research.html`, `contact.html`, `get-help.html` — generated
   top-level pages (do not hand-edit; rebuild instead).
 
 ## Editing content
 
 Home/About/Services/Contact/Get Help copy lives directly in `build.py` (see the
-`build_home`, `build_about`, `build_services`, `build_contact`, `build_get_help`
+`build_home`, `build_about`, `build_services`, `build_research`, `build_contact`, `build_get_help`
 functions).
 Policy copy lives in `content/policies/*.md` — edit the markdown, then
 rebuild.
@@ -52,11 +52,9 @@ Pages, etc.).
 
 ## Content provenance note
 
-The policy pages are drawn from KindPath Collective's internal governance
-folio (Phase 1). As of this site's creation, KindPath Collective Inc is
-still working toward NDIS Quality and Safeguards Commission registration;
-supports are currently delivered by the founders as sole traders. The
-policy pages are deliberately framed as "the practice standard we operate
-to now, in preparation for registration" rather than a claim of current
-registration — keep that framing if you update this content, until
-registration is actually complete.
+Public wording follows KindPath's 16 December 2026 reply to the ACNC. KindPath
+Collective Inc is not operating. The founders' NDIS support work is their own
+sole-trader work and is not KindPath's. The policy pages are prepared for when
+KindPath starts. Keep that framing until the facts change.
+
+Never put details of a real participant's situation in a policy, even unnamed.

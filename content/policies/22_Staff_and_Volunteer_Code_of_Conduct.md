@@ -2,11 +2,11 @@
 
 # Staff and Volunteer Code of Conduct
 
-Version 1.0 | Effective: 29 August 2026 | Review: 29 August 2027 | Owner: Director
+Version 1.1 | Effective: 23 December 2026 | Review: 29 August 2027 | Owner: Director
 
 ## 1. Purpose
 
-To set KindPathís own internal behavioural expectations for anyone working or volunteering on its behalf ó employees, contractors, volunteers, and family members providing support ó building on, and going further than, the minimum set by the NDIS Code of Conduct.
+To set KindPath‚Äôs own internal behavioural expectations for anyone working or volunteering on its behalf ‚Äî employees, contractors, volunteers, and family members providing support ‚Äî building on, and going further than, the minimum set by the NDIS Code of Conduct.
 
 ## 2. Scope
 
@@ -15,15 +15,15 @@ Everyone delivering any KindPath support or representing KindPath in any capacit
 ## 3. Expected conduct
 
 * Treat every participant, colleague, and member of the public with respect, regardless of how tired, frustrated, or under-resourced you feel.
-* Maintain clear professional boundaries in every support relationship, including ó especially ó where a personal or family relationship already exists with the participant. If youíre ever unsure whether something (a gift, a hug, a favour, contact outside agreed hours) is appropriate, ask before doing it, not after.
-* Be honest about your own limits. If a support situation is beyond your training, comfort, or capacity, say so ó to the Director, and where safe, to the participant.
-* Do not use your position for personal, financial or social advantage beyond whatís disclosed and agreed under the Conflict of Interest Policy.
-* Follow this folioís policies in practice, not just in principle ó and say so when a policy doesnít match reality, so it can be fixed.
-* Represent KindPathís values (as reflected in its founding doctrine documents) without overstating KindPathís current capability, registration status, or resources to a participant or funder.
+* Maintain clear professional boundaries in every support relationship, including ‚Äî especially ‚Äî where a personal or family relationship already exists with the participant. If you‚Äôre ever unsure whether something (a gift, a hug, a favour, contact outside agreed hours) is appropriate, ask before doing it, not after.
+* Be honest about your own limits. If a support situation is beyond your training, comfort, or capacity, say so ‚Äî to the Director, and where safe, to the participant.
+* Do not use your position for personal, financial or social advantage beyond what‚Äôs disclosed and agreed under the Conflict of Interest Policy.
+* Follow this folio‚Äôs policies in practice, not just in principle ‚Äî and say so when a policy doesn‚Äôt match reality, so it can be fixed.
+* Represent KindPath‚Äôs values (as reflected in its founding doctrine documents) without overstating KindPath‚Äôs current capability, registration status, or resources to a participant or funder.
 
 ## 4. Specific note on family-member and dual-relationship workers
 
-Where a worker has an existing personal relationship with a participant (as is currently the case), the ordinary ìstranger boundaryî instincts that structure most disability support relationships donít automatically apply, and have to be built deliberately instead. This means: - Physical affection (hugs, for example) that might feel natural in a personal friendship is treated as a workplace boundary question in the support relationship, discussed explicitly and agreed (or declined) in advance rather than decided in the moment. - A participantís request that blurs the line between ìfriendî and ìsupported personî (asking for a hug, asking for help outside agreed hours, sharing something that sounds like it needs a different kind of support) is met kindly, but the worker checks with the Director about how to handle it rather than improvising, especially early in a support relationship or where a positive behaviour support plan doesnít yet exist to guide it. - Getting this wrong occasionally, and correcting it ó as already happened and was handled appropriately ó is normal and expected in an emerging organisation without formalised training yet in place. What matters is that itís named, discussed, and corrected, not left unaddressed.
+Where a worker has an existing personal relationship with a participant, the ordinary ‚Äústranger boundary‚Äù instincts that structure most disability support relationships don‚Äôt automatically apply, and have to be built deliberately instead. This means: - Physical affection (hugs, for example) that might feel natural in a personal friendship is treated as a workplace boundary question in the support relationship, discussed explicitly and agreed (or declined) in advance rather than decided in the moment. - A participant‚Äôs request that blurs the line between ‚Äúfriend‚Äù and ‚Äúsupported person‚Äù (asking for a hug, asking for help outside agreed hours, sharing something that sounds like it needs a different kind of support) is met kindly, but the worker checks with the Director about how to handle it rather than improvising, especially early in a support relationship or where a positive behaviour support plan doesn‚Äôt yet exist to guide it. - Getting this wrong occasionally, and correcting it is normal and expected. What matters is that it‚Äôs named, discussed, and corrected, not left unaddressed.
 
 ## 5. Breach
 
@@ -35,7 +35,7 @@ Every worker signs this Code at induction and annually thereafter.
 
 ## 7. Related documents
 
-NDIS Code of Conduct Policy ∑ Sexual Harassment and Bullying Prevention Policy ∑ Human Resource Management Policy
+NDIS Code of Conduct Policy ¬∑ Sexual Harassment and Bullying Prevention Policy ¬∑ Human Resource Management Policy
 
 ## 8. Review
 

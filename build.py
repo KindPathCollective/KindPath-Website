@@ -20,10 +20,29 @@ POLICIES_OUT.mkdir(exist_ok=True)
 # Public contact email, used in the footer and on the Contact page.
 EMAIL = "info@kindpathcollective.org"
 
+# Shown in the footer. Change it whenever the public wording changes.
+UPDATED = "23 December 2026"
+
+# The one status statement. Used on Home, About and the plans page so they can't drift apart.
+# Keep it consistent with what KindPath has told the ACNC.
+STATUS = """
+    <div class="callout" id="status">
+      <p><strong>KindPath isn&rsquo;t operating yet.</strong> We have no clients, staff or income, and we&rsquo;re not taking referrals.</p>
+      <ul>
+        <li>We&rsquo;re an incorporated association in NSW (INC2600382).</li>
+        <li>We&rsquo;re not a registered charity. Our application is with the Australian Charities and Not-for-profits Commission (ACNC).</li>
+        <li>Donations to us aren&rsquo;t tax deductible.</li>
+        <li>We&rsquo;re not a registered NDIS provider, and we don&rsquo;t deliver NDIS supports.</li>
+      </ul>
+      <p>We plan to start in about a year, once our governance is in place and Sam has finished his Master of Social Work.</p>
+    </div>
+"""
+
 NAV = [
     ("index.html", "Home"),
     ("about.html", "About"),
-    ("services.html", "Services"),
+    ("services.html", "What we plan to do"),
+    ("research.html", "Research"),
     ("policies/index.html", "Our Policies"),
     ("contact.html", "Contact"),
 ]
@@ -84,7 +103,7 @@ def page(title: str, body: str, active: str = "", description: str = "") -> str:
 <header class="site-header">
   <div class="container header-inner">
     <a href="{prefix}index.html" class="brand">
-      <img src="{prefix}assets/kindpath-logo.png" alt="KindPath Collective" class="brand-logo" width="831" height="311">
+      <img src="{prefix}assets/kindpath-logo-name.png" alt="KindPath Collective" class="brand-logo" width="831" height="311">
     </a>
     <nav class="site-nav" aria-label="Primary">{nav_html}</nav>
   </div>
@@ -95,19 +114,19 @@ def page(title: str, body: str, active: str = "", description: str = "") -> str:
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <img src="{prefix}assets/kindpath-logo.png" alt="KindPath Collective" class="footer-logo" width="831" height="311">
-      <p class="footer-tagline">Free, broad-spectrum advocacy and research on Bundjalung Country.</p>
+      <img src="{prefix}assets/kindpath-logo-name.png" alt="KindPath Collective" class="footer-logo" width="831" height="311">
+      <p class="footer-tagline">Advocacy and research, in planning, on Bundjalung Country.</p>
     </div>
     <div class="footer-contact">
       <p>Bundjalung Country, Northern NSW</p>
       <p>Nimbin NSW</p>
       <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
-      <p>ABN 29 486 496 313</p>
+      <p>ABN 29 486 496 313 &middot; INC2600382</p>
     </div>
   </div>
   <div class="container">
-    <p class="footer-links"><a href="{prefix}get-help.html">Get help now</a><a href="{prefix}get-help.html#disclaimer">Not a crisis service</a><a href="{prefix}contact.html#referrals">How referrals work</a></p>
-    <p class="footer-legal">&copy; 2026 KindPath Collective Inc. KindPath Collective Inc is building toward NDIS registration; supports are currently delivered under our founders&rsquo; own sole-trader arrangements.</p>
+    <p class="footer-links"><a href="{prefix}get-help.html">Get help now</a><a href="{prefix}get-help.html#disclaimer">Not a crisis service</a><a href="{prefix}contact.html#referrals">Referrals</a></p>
+    <p class="footer-legal">&copy; 2026 KindPath Collective Inc, an incorporated association. Not yet operating. Not a registered charity or a registered NDIS provider. Website wording updated {UPDATED}.</p>
   </div>
 </footer>
 </body>
@@ -115,28 +134,21 @@ def page(title: str, body: str, active: str = "", description: str = "") -> str:
 """
 
 
-def service_lines() -> str:
-    """The four public service lines. Wording stays inside the brief and the existing registration caveat."""
+def planned_activities() -> str:
+    """The two planned activities, as described to the ACNC on 16 December 2026."""
     return """
     <ul class="service-grid">
       <li class="service-card">
-        <h3>Free social advocacy</h3>
-        <p>Free social advocacy via the Life-Field tool. No NDIS plan is needed for this advocacy.</p>
+        <p class="card-tag">Planned</p>
+        <h3>NDIS and allied service advocacy</h3>
+        <p>Staying with a person across NDIS, health, housing, family and community services. Specialist services do the specialist work. Our job would be making sure the person isn&rsquo;t lost between them.</p>
       </li>
       <li class="service-card">
-        <h3>NDIS Specialist Support Coordination</h3>
-        <p>Specialist Support Coordination. Registration is still in progress, as noted below.</p>
-      </li>
-      <li class="service-card">
-        <h3>KindPath Succession</h3>
-        <p>Mentoring for people about to leave prison.</p>
-      </li>
-      <li class="service-card">
-        <h3>Social Impact Consultancy</h3>
-        <p>Social impact consultancy, alongside the advocacy and research.</p>
+        <p class="card-tag">Planned</p>
+        <h3>Social advocacy</h3>
+        <p>One-to-one help for people who don&rsquo;t need an NDIS plan, or whose problems sit outside it. That could mean help with letters, forms and complaints, making calls together, or going along to appointments. It would be free.</p>
       </li>
     </ul>
-    <p class="registration-note">KindPath Collective Inc is building toward NDIS registration. Until that registration is complete, supports are delivered under our founders&rsquo; own sole-trader arrangements.</p>
 """
 
 
@@ -144,59 +156,45 @@ def build_home():
     body = f"""
 <section class="hero">
   <div class="container">
-    <h1>Free, broad-spectrum advocacy and research</h1>
-    <p class="hero-sub">Community authority before programs.</p>
+    <h1>One steady presence between services</h1>
+    <p class="hero-sub">Advocacy and research, in planning</p>
     <p class="hero-location">Bundjalung Country, Northern NSW</p>
     <div class="hero-actions">
-      <a href="#services" class="btn btn-primary">Four service lines</a>
-      <a href="contact.html#referrals" class="btn btn-outline">How referrals work</a>
+      <a href="services.html" class="btn btn-primary">What we plan to do</a>
+      <a href="research.html" class="btn btn-outline">Our research</a>
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="purpose-title">
+<section class="section" aria-labelledby="status-title">
   <div class="container prose">
-    <h2 id="purpose-title">What we are here for</h2>
-    <p>KindPath Collective is free, broad-spectrum advocacy and research on Bundjalung Country. Community authority comes before programs.</p>
-    <p>We are not a crisis service. If you need help today, <a href="get-help.html">these services can help right now</a>.</p>
+    <h2 id="status-title">Where we&rsquo;re at</h2>
+{STATUS}
+    <p>If you need help today, <a href="get-help.html">these services can help right now</a>.</p>
   </div>
 </section>
 
-<section class="section section-alt" id="services" aria-labelledby="services-title">
-  <div class="container">
-    <h2 id="services-title">Four service lines</h2>
-{service_lines()}
-    <p class="section-cta"><a href="services.html">More on how we work</a></p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="promise-title">
-  <div class="container">
-    <h2 id="promise-title">How we work</h2>
-    <ul class="promise-grid">
-      <li class="promise-card">
-        <h3>One steady presence</h3>
-        <p>When services change and systems don&rsquo;t talk to each other, we stay. Free advocacy, no NDIS plan needed.</p>
-      </li>
-      <li class="promise-card">
-        <h3>Private &mdash; your information stays yours</h3>
-        <p>We only share what you consent to, with who you consent to, and nothing else.</p>
-      </li>
-      <li class="promise-card">
-        <h3>You&rsquo;re in charge, always</h3>
-        <p>Every plan starts from what matters to you &mdash; not the paperwork.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="section section-alt" aria-labelledby="reach-title">
+<section class="section section-alt" aria-labelledby="purpose-title">
   <div class="container prose">
-    <h2 id="reach-title">How people reach us</h2>
-    <p>We keep our caseload small on purpose, so we can stay with each person for the long haul. That means we work by referral: most people come to us through a support worker, GP, coordinator, local service, family member or carer.</p>
-    <p>If you think we could help you or someone you support, <a href="contact.html#referrals">here is how referrals work</a>. If you need help today, <a href="get-help.html">these services can help right now</a>.</p>
-    <h2>Research</h2>
-    <p>Research sits with the advocacy. What we are learning, and the fact that we are not recruiting participants through this website, is on the <a href="about.html">About page</a>.</p>
+    <h2 id="purpose-title">Why KindPath</h2>
+    <p>People often get passed between services, or caught in loops of hand-offs. There&rsquo;s rarely one organisation that can stay beside them the whole way, so their advocacy ends up fragmented too.</p>
+    <p>We want to be that steady presence for adults in the Northern Rivers, and to understand why the gaps keep appearing.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="plans-title">
+  <div class="container">
+    <h2 id="plans-title">What we plan to do</h2>
+{planned_activities()}
+    <p class="section-cta"><a href="services.html">More about our plans</a></p>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="research-title">
+  <div class="container prose">
+    <h2 id="research-title">What we&rsquo;re asking</h2>
+    <p>How do people in the Northern Rivers, and the workers who support them, actually experience fragmented services? And how has that changed since the NDIS began?</p>
+    <p><a href="research.html">Read about our research</a></p>
   </div>
 </section>
 """
@@ -204,14 +202,14 @@ def build_home():
         page(
             "Home",
             body,
-            description="Free, broad-spectrum advocacy and research on Bundjalung Country. Community authority before programs.",
+            description="KindPath Collective is planning advocacy and research about fragmented services in the Northern Rivers, NSW. Not operating yet.",
         ),
         encoding="utf-8",
     )
 
 
 def build_about():
-    body = """
+    body = f"""
 <section class="section page-header">
   <div class="container">
     <h1>Who we are</h1>
@@ -219,35 +217,29 @@ def build_about():
 </section>
 <section class="section">
   <div class="container prose">
-    <p>KindPath Collective is a broad-spectrum advocacy service, currently building toward full NDIS
-    registration and operating today under our founders&rsquo; own sole-trader arrangements.</p>
-    <p>We support people to understand their rights, make their own decisions, and get access to the
-    services and supports they&rsquo;re entitled to &mdash; without jargon, and without an agenda that
-    isn&rsquo;t theirs.</p>
-    <p>Our approach starts from the person, not the paperwork: we listen first, then build the plan
-    around what actually matters to them.</p>
-
-    <h2>Why we stay small</h2>
-    <p>The service system in our region is fragmented: people are passed between agencies, re-telling their story each time. What&rsquo;s usually missing is someone who stays. That&rsquo;s the job we&rsquo;ve chosen. To do it properly we keep a small, deliberate caseload and work by referral, partnering with other services rather than trying to become one big one.</p>
-
-    <h2>What we&rsquo;re learning</h2>
-    <p>Alongside our practice, we&rsquo;re researching how service fragmentation is actually experienced by practitioners and the people they support across the Northern Rivers, and how it has changed since the NDIS was introduced. We&rsquo;ll share what we find once it has been properly checked. We&rsquo;re not recruiting participants through this website.</p>
+    <p>KindPath Collective is a small incorporated association based in Nimbin, on Bundjalung Country. We&rsquo;re planning advocacy for people who get lost between services, and research into why that happens.</p>
 
     <h2>Where we&rsquo;re at</h2>
-    <p>KindPath Collective Inc is an incorporated association working toward its own NDIS Quality and
-    Safeguards Commission registration. Until that registration is complete, supports are delivered by
-    our founders as sole traders, operating to the same standard we&rsquo;re building the organisation
-    around from day one &mdash; so the eventual transition is a change of paperwork, not a change of how
-    support is actually delivered. You can read the practice standards we hold ourselves to on our
-    <a href="policies/index.html">policies page</a>.</p>
+{STATUS}
 
     <h2>Our founders</h2>
-    <p>KindPath was co-founded by Samuel Cross and Tristina Hay, based on Bundjalung Country in Nimbin, Northern NSW.</p>
+    <p>KindPath was co-founded by Samuel Cross and Tristina Hay, who are partners in life as well as in this work.</p>
+    <ul>
+      <li><strong>Sam</strong> has a Bachelor of Social Science (Social Welfare) and a Diploma of Disability, and is halfway through a Master of Social Work at Charles Sturt University. He has worked in disability services since 2014.</li>
+      <li><strong>Tris</strong> is working towards a Diploma of Community Services.</li>
+    </ul>
+
+    <h2 id="separate">Our own work is separate</h2>
+    <p>Sam and Tris each work as independent NDIS support workers, and Sam also provides support coordination. They do that as individual sole traders, under their own ABNs and their own agreements. It isn&rsquo;t KindPath&rsquo;s work, and KindPath receives nothing from it.</p>
+    <p>None of that work would move into KindPath without committee approval, written agreements, and any NDIS registration it needs.</p>
+
+    <h2>Why we&rsquo;ll stay small</h2>
+    <p>Staying with someone takes time. When we start, we plan to keep a small caseload and work alongside other services, not try to replace them.</p>
   </div>
 </section>
 """
     (ROOT / "about.html").write_text(
-        page("About", body, active="about.html", description="KindPath Collective is a referral-based, broad-spectrum advocacy organisation on Bundjalung Country, Northern NSW."),
+        page("About", body, active="about.html", description="Who is behind KindPath Collective, and where the organisation is up to."),
         encoding="utf-8",
     )
 
@@ -256,31 +248,91 @@ def build_services():
     body = f"""
 <section class="section page-header">
   <div class="container">
-    <h1>How we help</h1>
+    <h1>What we plan to do</h1>
   </div>
 </section>
 
 <section class="section">
   <div class="container prose">
-    <p>KindPath doesn&rsquo;t specialise in one system. We stay with people across the whole journey &mdash; through NDIS, health, housing, family and community services &mdash; as one consistent presence when everything else feels fragmented. Specialist services do the specialist work; we make sure the person isn&rsquo;t lost between them.</p>
-    <p>We work by referral and keep our caseload deliberately small. <a href="contact.html#referrals">How referrals work</a>.</p>
+{STATUS}
   </div>
 </section>
 
-<section class="section" aria-labelledby="service-lines-title">
+<section class="section section-alt" aria-labelledby="activities-title">
   <div class="container">
-    <h2 id="service-lines-title">Four service lines</h2>
-{service_lines()}
+    <h2 id="activities-title">Two kinds of advocacy</h2>
+{planned_activities()}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container prose">
+    <h2>Who it would be for</h2>
+    <p>Adults living in the Northern Rivers, including people in rural and remote areas who can&rsquo;t easily get to services.</p>
+
+    <h2>How it would work</h2>
+    <ul>
+      <li><strong>By referral from another service</strong>, such as a support coordinator, GP or local community service, and only with the person&rsquo;s agreement.</li>
+      <li><strong>The person decides.</strong> We&rsquo;d start with what matters to them, not the paperwork.</li>
+      <li><strong>Private.</strong> We&rsquo;d share only what the person agrees to, with who they agree to, unless the law requires otherwise or someone&rsquo;s safety is at serious risk.</li>
+      <li><strong>Honest about limits.</strong> If we were full, or not the right fit, we&rsquo;d say so straight away and help point to other options.</li>
+    </ul>
+
+    <h2>What we wouldn&rsquo;t do</h2>
+    <p>We wouldn&rsquo;t give legal or financial advice. We&rsquo;re not a crisis or statutory service. No one would deliver supports through KindPath without a cleared NDIS Worker Screening Check.</p>
   </div>
 </section>
 """
     (ROOT / "services.html").write_text(
         page(
-            "Services",
+            "What we plan to do",
             body,
             active="services.html",
-            description="KindPath's four service lines: free social advocacy, NDIS Specialist Support Coordination, KindPath Succession, and Social Impact Consultancy.",
+            description="The advocacy KindPath Collective plans to offer adults in the Northern Rivers. Not operating yet.",
         ),
+        encoding="utf-8",
+    )
+
+
+def build_research():
+    body = """
+<section class="section page-header">
+  <div class="container">
+    <h1>Research</h1>
+  </div>
+</section>
+<section class="section">
+  <div class="container prose">
+    <div class="callout"><strong>Early days.</strong> This research is at the planning stage. We have no findings to report, and we&rsquo;re not recruiting participants.</div>
+
+    <h2>The question</h2>
+    <p>What is the reality of service fragmentation for workers and the people they support in the Northern Rivers, and how has it changed since the NDIS began?</p>
+    <p>Put another way: what kind of fragmentation replaced what kind, and who carries the cost of the difference now?</p>
+
+    <h2>Why it matters</h2>
+    <p>When services don&rsquo;t connect, someone has to do the connecting. Often that&rsquo;s the person who needs the help, their family, or a worker doing it unpaid. We want to describe that work properly, so it can be seen and dealt with.</p>
+
+    <h2>Where we&rsquo;re looking</h2>
+    <p>Seven local government areas: Tweed, Byron, Ballina, Lismore, Richmond Valley, Kyogle and Clarence Valley.</p>
+
+    <h2>How we&rsquo;ll go about it</h2>
+    <ol>
+      <li><strong>Public sources first.</strong> We&rsquo;re starting with published reports, inquiries and service information to map what exists and where the hand-offs are.</li>
+      <li><strong>People only with ethics approval.</strong> We won&rsquo;t interview or survey anyone until the project has been through a proper ethics review.</li>
+      <li><strong>No client information.</strong> We don&rsquo;t use information from Sam&rsquo;s or Tris&rsquo;s support work as research data.</li>
+      <li><strong>Checked, then shared.</strong> We&rsquo;ll publish what we find once it has been checked, including anything that shows we were wrong.</li>
+    </ol>
+
+    <h2>Being straight about evidence</h2>
+    <p>When we publish, we&rsquo;ll say which claims rest on solid sources, which are our own argument, and which are still untested.</p>
+
+    <h2>Interested?</h2>
+    <p>If you research or work in this area, we&rsquo;d like to hear from you. Email <a href="mailto:%s?subject=Research">%s</a>. Please don&rsquo;t send information that could identify a client.</p>
+  </div>
+</section>
+""" % (EMAIL, EMAIL)
+    (ROOT / "research.html").write_text(
+        page("Research", body, active="research.html", description="KindPath's planned research into service fragmentation across the Northern Rivers, NSW."),
         encoding="utf-8",
     )
 
@@ -296,34 +348,32 @@ def build_contact():
   <div class="container prose">
     <div class="callout"><strong>Need help right now?</strong> KindPath is not a crisis or 24-hour service. In immediate danger, call <a href="tel:000">000</a>. For other urgent support, see <a href="get-help.html">Get help now</a>.</div>
 
-    <h2 id="referrals">How referrals work</h2>
-    <p>KindPath works by referral. We keep our caseload small so we can stay with each person over time, which means we usually can&rsquo;t take direct requests from the public. There&rsquo;s still a path to us:</p>
+    <h2 id="referrals">Referrals</h2>
+    <p><strong>We&rsquo;re not taking referrals yet.</strong> KindPath isn&rsquo;t operating, so please don&rsquo;t send us anyone&rsquo;s personal details.</p>
+    <p>If you&rsquo;re looking for support now:</p>
     <ul class="pathway-list">
-      <li><strong>Already working with a service?</strong> Ask your support worker, support coordinator, case manager or GP to refer you to KindPath.</li>
-      <li><strong>Not connected to any service yet?</strong> A local community service or your GP can talk with you about what you need and refer you on. For disability supports, the <a href="get-help.html">Disability Gateway</a> is a good first call. If you can&rsquo;t find anyone to refer you, email us and we&rsquo;ll help you find a way in.</li>
-      <li><strong>Referring someone?</strong> Services, family members and carers can all refer. Email <a href="mailto:{EMAIL}?subject=Referral">{EMAIL}</a> with &ldquo;Referral&rdquo; in the subject. Please make sure the person knows about and agrees to the referral before you send their details.</li>
+      <li><strong>Already working with a service?</strong> Your support worker, support coordinator, case manager or GP can help you find an advocate.</li>
+      <li><strong>Not connected to a service?</strong> For disability supports, the <a href="get-help.html">Disability Gateway</a> is a good first call. Your GP or local neighbourhood centre can help too.</li>
     </ul>
-    <p>If we&rsquo;re not the right fit, or our caseload is full, we&rsquo;ll tell you honestly and help point to someone who is.</p>
-
-    <h2>Referral partners</h2>
-    <p>We work alongside local health, disability, community and government services across the Northern Rivers, and we&rsquo;re building formal referral partnerships now. Details will be listed here once they&rsquo;re confirmed.</p>
+    <p>When we start, referrals will come from other services, with the person&rsquo;s agreement. We&rsquo;ll post the details here.</p>
 
     <h2>Contact details</h2>
     <ul class="contact-list">
       <li><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></li>
       <li><strong>Location:</strong> Nimbin NSW (Bundjalung Country)</li>
       <li><strong>ABN:</strong> 29 486 496 313</li>
+      <li><strong>Incorporation number:</strong> INC2600382</li>
     </ul>
     <h2>Want to make a complaint or give feedback?</h2>
-    <p>You can tell us directly, in whatever way is easiest for you &mdash; and you can always contact
-    the NDIS Commission directly too, on <strong>1800 035 544</strong>. See our
+    <p>You can tell us directly, in whatever way is easiest for you. If your complaint is about NDIS supports from any provider, you can also contact
+    the NDIS Quality and Safeguards Commission on <a href="tel:1800035544">1800 035 544</a>. See our
     <a href="policies/feedback-and-complaints-management-policy.html">Feedback and Complaints Management Policy</a>
     for the full detail.</p>
   </div>
 </section>
 """
     (ROOT / "contact.html").write_text(
-        page("Contact", body, active="contact.html", description="How referrals to KindPath Collective work, and how to contact us."),
+        page("Contact", body, active="contact.html", description="How to contact KindPath Collective. We are not taking referrals yet."),
         encoding="utf-8",
     )
 
@@ -356,7 +406,7 @@ def build_get_help():
     <h2>If you need an interpreter or relay</h2>
     <p>Call TIS National on <a href="tel:131450">131 450</a> and ask them to connect you to any service above. If you are deaf or have difficulty hearing or speaking, use the National Relay Service &mdash; TTY users call <a href="tel:133677">133 677</a>, Speak and Listen users call <a href="tel:1300555727">1300 555 727</a>, then ask for the number you need.</p>
     <h2 id="disclaimer">KindPath is not a crisis service</h2>
-    <p>KindPath Collective provides continuity-of-relationship advocacy by referral. We are not a crisis line, emergency service or 24-hour service. If you are in danger, in distress, or need urgent help outside our hours, contact 000 or one of the services above.</p>
+    <p>KindPath Collective is not operating yet. We are not a crisis line, emergency service or 24-hour service. If you are in danger, in distress, or need urgent help outside our hours, contact 000 or one of the services above.</p>
     <p>Using this website, or contacting us through it, does not create a client or support relationship with KindPath. Information on this site is general and isn&rsquo;t a substitute for advice about your own situation.</p>
     <p class="footer-note" style="color:var(--muted);font-size:13px">Numbers checked 24 September 2026. If a number doesn&rsquo;t work, call 000 in an emergency and <a href="contact.html">let us know</a> so we can fix it.</p>
   </div>
@@ -431,10 +481,8 @@ def build_policies():
 </section>
 <section class="section">
   <div class="container prose">
-    <p>KindPath Collective Inc is currently building toward NDIS Quality and Safeguards Commission
-    registration. The policies below describe the practice standard our founders operate to today,
-    as sole traders, in preparation for KindPath itself becoming the registered operating entity
-    &mdash; the practice is real now; full registration is still in progress.</p>
+    <p>KindPath isn&rsquo;t operating yet. These are the policies we&rsquo;ve prepared for when it does, written with the NDIS Practice Standards in mind. Having them here doesn&rsquo;t mean KindPath is registered with, or approved by, the NDIS Commission.</p>
+    <p>Sam&rsquo;s and Tris&rsquo;s own support work is separate, and is covered by their own agreements with the people they support. <a href="../about.html#separate">More about that</a>.</p>
   </div>
 </section>
 <section class="section section-alt">
@@ -446,7 +494,7 @@ def build_policies():
 </section>
 """
     (POLICIES_OUT / "index.html").write_text(
-        page("Our Policies", body, active="policies", description="The NDIS practice standards KindPath Collective operates to."),
+        page("Our Policies", body, active="policies", description="The policies KindPath Collective has prepared for when it starts operating."),
         encoding="utf-8",
     )
 
@@ -570,15 +618,9 @@ h3 { font-size: 1.125rem; margin: 0 0 0.4rem; }
   border-radius: 14px;
   padding: 1.15rem 1.15rem 1.25rem;
 }
-.registration-note {
-  margin: 1.25rem 0 0;
-  padding: 1rem 1.1rem;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--navy);
-  border-radius: 10px;
-  max-width: 46rem;
-}
+.card-tag { margin: 0 0 0.35rem; font-size: 0.9rem; font-weight: 700; color: var(--muted); }
+.callout > :last-child { margin-bottom: 0; }
+.callout ul { padding-left: 1.25rem; margin: 0 0 1rem; }
 .section-cta { margin-top: 1.5rem; }
 .section-cta a { font-weight: 700; }
 
@@ -688,6 +730,7 @@ if __name__ == "__main__":
     build_home()
     build_about()
     build_services()
+    build_research()
     build_contact()
     build_get_help()
     build_policies()
