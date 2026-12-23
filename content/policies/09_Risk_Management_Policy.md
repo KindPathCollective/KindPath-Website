@@ -2,7 +2,7 @@
 
 # Risk Management Policy
 
-Version 1.0 | Effective: 29 August 2026 | Review: 29 August 2027 | Owner: Director
+Version 1.1 | Effective: 23 December 2026 | Review: 29 August 2027 | Owner: Director
 
 ## 1. Purpose
 
@@ -10,26 +10,26 @@ To identify, assess and manage risks to participants, workers, and the organisat
 
 ## 2. Legislative and standards basis
 
-* NDIS Practice Standards, Module 2: Governance and Operational Management ó Risk management.
+* NDIS Practice Standards, Module 2: Governance and Operational Management ‚Äî Risk management.
 * Work Health and Safety Act 2011 (NSW).
 
 ## 3. Policy statement
 
-Risk management at KindPath covers four linked areas: participant safety risk, worker safety risk (including psychosocial risk), organisational/financial risk, and service continuity risk. Risk is assessed honestly, including risks created by KindPathís current small size and pre-registration status ó pretending a risk doesnít exist because addressing it is inconvenient is itself a governance failure.
+Risk management at KindPath covers four linked areas: participant safety risk, worker safety risk (including psychosocial risk), organisational/financial risk, and service continuity risk. Risk is assessed honestly, including risks created by KindPath‚Äôs current small size and pre-registration status ‚Äî pretending a risk doesn‚Äôt exist because addressing it is inconvenient is itself a governance failure.
 
 ## 4. Procedure
 
 1. **Identify.** Risks are identified from four sources: routine review, incidents/near-misses (Incident Management Policy), complaints (Feedback and Complaints Management Policy), and direct staff/participant input.
 2. **Assess.** Each risk is rated for likelihood (rare/unlikely/possible/likely/almost certain) and consequence (negligible/minor/moderate/major/catastrophic), producing a risk rating used to prioritise action.
-3. **Treat.** For each material risk, the Risk Register (Module 6) records the treatment: eliminate, reduce, transfer (e.g.†insurance), or accept (with sign-off and reasoning ó ìacceptî is not a default for anything rated moderate or above).
+3. **Treat.** For each material risk, the Risk Register (Module 6) records the treatment: eliminate, reduce, transfer (e.g.¬†insurance), or accept (with sign-off and reasoning ‚Äî ‚Äúaccept‚Äù is not a default for anything rated moderate or above).
 4. **Monitor.** The Risk Register is reviewed at minimum quarterly while KindPath is at its current scale, and immediately after any serious incident.
 
-## 5. Current standing risks (illustrative ó full detail in the Risk Register)
+## 5. Standing risks (illustrative ‚Äî full detail in the Risk Register)
 
-* **Insurance gap:** public liability and professional indemnity not yet confirmed in place while direct support is being delivered. Rated high consequence; treatment: confirm cover before further support delivery, or explicitly document acceptance of the gap with reasoning and a closing date.
-* **Worker screening gap:** NDIS Worker Screening Checks / WWCC not yet systematised for everyone delivering support, including family-member workers. Rated high; treatment: implement per the Human Resource Management Policy.
+* **Insurance:** public liability and professional indemnity cover held by KindPath must be confirmed before KindPath delivers any support. Rated high consequence.
+* **Worker screening:** NDIS Worker Screening Checks, and a WWCC where relevant, must be cleared before anyone delivers support through KindPath, including family-member workers. Rated high; treatment: Human Resource Management Policy.
 * **Family-member worker boundary risk:** where a worker is also a family member of the Director, professional boundaries can blur in ways a stranger-worker relationship would not. Rated moderate-to-high depending on the specific support; treatment: explicit role-scoping documents, supervision, and the boundary-setting procedures in the Sexual Harassment and Bullying Prevention Policy and Independence and Informed Choice Policy.
-* **Single point of failure:** KindPathís current support delivery relies heavily on very few people (including the Director personally). Rated moderate; treatment: Continuity of Supports Policy.
+* **Single point of failure:** KindPath would rely heavily on very few people when it starts (including the Director personally). Rated moderate; treatment: Continuity of Supports Policy.
 
 ## 6. Roles and responsibilities
 
@@ -38,7 +38,7 @@ Risk management at KindPath covers four linked areas: participant safety risk, w
 
 ## 7. Related documents
 
-Risk Register (Module 6) ∑ WHS Policy and Procedures ∑ Continuity of Supports Policy ∑ Incident Management Policy
+Risk Register (Module 6) ¬∑ WHS Policy and Procedures ¬∑ Continuity of Supports Policy ¬∑ Incident Management Policy
 
 ## 8. Review
 

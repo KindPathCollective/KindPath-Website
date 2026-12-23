@@ -116,15 +116,9 @@ h3 { font-size: 1.125rem; margin: 0 0 0.4rem; }
   border-radius: 14px;
   padding: 1.15rem 1.15rem 1.25rem;
 }
-.registration-note {
-  margin: 1.25rem 0 0;
-  padding: 1rem 1.1rem;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--navy);
-  border-radius: 10px;
-  max-width: 46rem;
-}
+.card-tag { margin: 0 0 0.35rem; font-size: 0.9rem; font-weight: 700; color: var(--muted); }
+.callout > :last-child { margin-bottom: 0; }
+.callout ul { padding-left: 1.25rem; margin: 0 0 1rem; }
 .section-cta { margin-top: 1.5rem; }
 .section-cta a { font-weight: 700; }
 
